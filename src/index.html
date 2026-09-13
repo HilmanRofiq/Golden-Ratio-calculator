@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Calculator Designer</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Calculator Designer</h1>
+        </header>
+
+        <main class="container">
+            <section class="panel controls">
+                <h2>Insert the number:</h2>
+                <div class="input-group">
+                    <input type="number" id="base-number" placeholder="1.618..." step="any" />
+                </div>
+
+                <div class="slider-group">
+                    <label for="accuracy">How Accurate: <span id="accuracy-val">10</span></label>
+                    <input type="range" id="accuracy" min="0" max="20" value="10" />
+                </div>
+
+                <div class="explanation">
+                    <p>
+                        This Calculator is for designers or anyone who wants to seek the golden ratio number from the
+                        reference number. By counting several levels smaller or larger based on the golden ratio.
+                    </p>
+                    <p class="math">&phi; = (1 + &radic;5) / 2 &approx; 1.6180339887...</p>
+                </div>
+            </section>
+
+            <section class="panel results">
+                <h2 class="math-title">GR(&times;n)</h2>
+                <div id="higher-results" class="result-list">
+                    <div class="result-item" title="Click to copy">2.6180</div>
+                    <div class="result-item" title="Click to copy">4.2360</div>
+                    <div class="result-item" title="Click to copy">6.8541</div>
+                </div>
+            </section>
+
+            <section class="panel results">
+                <h2 class="math-title">GR(/n)</h2>
+                <div id="lower-results" class="result-list">
+                    <div class="result-item" title="Click to copy">0.6180</div>
+                    <div class="result-item" title="Click to copy">0.3820</div>
+                    <div class="result-item" title="Click to copy">0.2361</div>
+                </div>
+            </section>
+        </main>
+
+        <script src="main.js"></script>
+    </body>
+</html>

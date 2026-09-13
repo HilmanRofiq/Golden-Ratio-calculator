@@ -1,0 +1,146 @@
+:root {
+    /* Color Palette based on your mockup */
+    --bg-color: #5d6778;
+    --panel-bg: #d7dbe2;
+    --input-bg: #c0c6d3;
+    --text-main: #1a1a1a;
+    --text-muted: #333333;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-main);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Header styling */
+header h1 {
+    background-color: var(--panel-bg);
+    padding: 12px 40px;
+    border-radius: 8px;
+    margin-top: 40px;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: normal;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Main 3-column grid container */
+.container {
+    display: grid;
+    /* The left column is slightly wider to accommodate the text */
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 30px;
+    max-width: 1000px;
+    width: 90%;
+    margin-top: 40px;
+}
+
+/* Shared panel styling */
+.panel {
+    background-color: var(--panel-bg);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Left Panel specific tweaks */
+.controls h2 {
+    font-size: 1.1rem;
+    margin-top: 0;
+    font-weight: 500;
+}
+
+.input-group {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.input-group input {
+    width: 85%;
+    padding: 12px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--input-bg);
+    text-align: center;
+    outline: none;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.slider-group {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.slider-group input[type="range"] {
+    flex-grow: 1;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.explanation {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 15px;
+    margin-top: auto;
+}
+
+.explanation .math {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Middle and Right Panels styling */
+.math-title {
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    font-weight: normal;
+    margin-top: 0;
+    font-size: 1.4rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding-bottom: 15px;
+}
+
+.result-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Interactive click-to-copy items */
+.result-item {
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.result-item:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.result-item:active {
+    transform: translateY(0);
+}
