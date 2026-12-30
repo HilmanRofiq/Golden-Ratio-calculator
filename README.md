@@ -4,6 +4,10 @@ A desktop calculator for designers and anyone who wants to explore proportions b
 
 The interface is built with plain HTML, CSS, and JavaScript and packaged as a desktop application using Tauri and Rust.
 
+## Screenshot
+
+![Golden Ratio Calculator showing larger and smaller values for a reference number of 20](src/assets/swappy-20261230_184759.png)
+
 ## Features
 
 - Calculate 10 larger and 10 smaller values from a reference number.
